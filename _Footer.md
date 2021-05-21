@@ -1,1 +1,1 @@
-- 멋짐포츈, 섹시에어, 바다왔당, 도봉산 매콤주먹 우기, 낙성대 검프  Subway Application API Document
+- 멋짐포츈, 섹시에어, 바다왔당, 도봉산 매콤주먹 우기, 까리남 검프  Subway Application API Document
